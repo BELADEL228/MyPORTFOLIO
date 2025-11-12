@@ -1,0 +1,22 @@
+# Ignore sensitive files and configuration
+config.php
+.env.local
+.env
+vendor/
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-workspace
+node_modules/
+
+# Ignore OS files
+Thumbs.db
+.cache/
+
+# Ignore IDE
+.phpstorm.meta.php
+_ide_helper.php
